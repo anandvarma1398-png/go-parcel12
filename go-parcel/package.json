@@ -1,0 +1,9 @@
+{
+  "name": "go-parcel",
+  "version": "1.0.0",
+  "private": true,
+  "description": "GO PARCEL: send parcels with travellers already going your way",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
